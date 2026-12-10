@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared primary button: rich purple gradient (light → dark, left → right)
+     with white text and pill corners, matching the Profile screen's
+     Edit Profile button. Disabled state uses a clearly lighter flat fill.
+     The ripple flashes a darker purple for pressed feedback. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/purple_primary_disabled" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+    <item>
+        <ripple android:color="#335B35B5">
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="@color/purple_gradient_start"
+                        android:centerColor="@color/purple_gradient_center"
+                        android:endColor="@color/purple_gradient_end"
+                        android:angle="0" />
+                    <corners android:radius="28dp" />
+                </shape>
+            </item>
+        </ripple>
+    </item>
+</selector>

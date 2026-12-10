@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Subtle botanical leaf cluster for the top-right of the admin header.
+     Very low alpha so it decorates without hurting contrast. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="132dp"
+    android:height="132dp"
+    android:viewportWidth="132"
+    android:viewportHeight="132">
+    <!-- Large leaf -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.13"
+        android:pathData="M30,128 C14,92 26,38 74,8 C88,54 58,104 36,128 Z" />
+    <!-- Slanted secondary leaf -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.09"
+        android:pathData="M38,130 C64,108 96,78 122,30 C92,46 56,90 38,130 Z" />
+    <!-- Small accent leaf -->
+    <path
+        android:fillColor="#C9B8F5"
+        android:fillAlpha="0.14"
+        android:pathData="M22,110 C44,104 60,110 70,122 C52,126 34,122 22,110 Z" />
+</vector>

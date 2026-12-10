@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HomeAura" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand the Material palette so components that fall back to
+             colorPrimary (button tint selectors, ripples, progress bars) use
+             the HomeAura purple in BOTH light and dark mode instead of the
+             Material3 baseline (a pale lavender in dark mode, which made every
+             button look disabled). -->
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorOnPrimary">@color/purple_on_primary</item>
+
+        <!-- Every plain <Button> in the app inflates as a MaterialButton with
+             this style: strong purple fill, white label, darker pressed state
+             and a clearly lighter disabled state. Buttons that set their own
+             custom drawable + backgroundTint="@null" keep their drawable. -->
+        <item name="materialButtonStyle">@style/Widget.HomeAura.Button</item>
+    </style>
+
+    <style name="Theme.HomeAura" parent="Base.Theme.HomeAura" />
+
+    <!-- Primary filled button: rich purple gradient pill (Edit Profile style).
+         backgroundTint must be null or MaterialButton would flatten the
+         gradient to a solid tint. -->
+    <style name="Widget.HomeAura.Button" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/login_button_background</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:textColor">@color/primary_button_text</item>
+    </style>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Faint bottom-of-screen illustration: hills, house, bushes and foliage -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="170dp"
+    android:viewportWidth="400"
+    android:viewportHeight="170">
+
+    <!-- Back hill band (pale mint) -->
+    <path
+        android:fillColor="#DFF0E6"
+        android:pathData="M0,120 C80,96 150,102 220,116 C290,130 350,124 400,110 L400,170 L0,170 Z" />
+
+    <!-- Foreground ground (very pale lavender-green) -->
+    <path
+        android:fillColor="#EAF6EF"
+        android:pathData="M0,140 C90,128 180,132 260,142 C320,150 370,146 400,140 L400,170 L0,170 Z" />
+
+    <!-- House body (pale lavender-white) -->
+    <path
+        android:fillColor="#F3F0FB"
+        android:pathData="M170,96 L250,96 L250,150 L170,150 Z" />
+    <!-- Roof -->
+    <path
+        android:fillColor="#C9BDF0"
+        android:pathData="M162,96 L210,62 L258,96 Z" />
+    <!-- Door -->
+    <path
+        android:fillColor="#B7A9EC"
+        android:pathData="M204,150 L204,116 L222,116 L222,150 Z" />
+    <!-- Windows -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M180,110 L196,110 L196,124 L180,124 Z M226,110 L242,110 L242,124 L226,124 Z" />
+
+    <!-- Bushes (soft mint + pale violet) -->
+    <path
+        android:fillColor="#CBE9D6"
+        android:pathData="M120,150 C120,138 132,132 142,136 C150,128 166,130 170,140 C176,132 190,134 194,144 C198,150 194,154 188,154 L126,154 C120,154 118,152 120,150 Z" />
+    <path
+        android:fillColor="#DCD2F5"
+        android:pathData="M252,152 C252,140 266,134 278,139 C288,131 304,134 308,145 C314,138 328,141 330,150 C332,156 326,158 320,158 L260,158 C254,158 252,156 252,152 Z" />
+
+    <!-- Left foliage cluster -->
+    <path
+        android:fillColor="#8FCFA8"
+        android:pathData="M28,150 C10,132 8,104 22,86 C40,98 46,126 40,150 Z" />
+    <path
+        android:fillColor="#A9DDC0"
+        android:pathData="M52,154 C44,136 48,116 62,106 C74,120 74,142 64,154 Z" />
+    <path
+        android:fillColor="#B9A7EE"
+        android:pathData="M6,154 C0,140 2,124 12,116 C22,126 24,144 18,154 Z" />
+
+    <!-- Right foliage cluster -->
+    <path
+        android:fillColor="#8FCFA8"
+        android:pathData="M372,150 C390,132 392,104 378,86 C360,98 354,126 360,150 Z" />
+    <path
+        android:fillColor="#A9DDC0"
+        android:pathData="M348,154 C356,136 352,116 338,106 C326,120 326,142 336,154 Z" />
+    <path
+        android:fillColor="#B9A7EE"
+        android:pathData="M394,154 C400,140 398,124 388,116 C378,126 376,144 382,154 Z" />
+</vector>

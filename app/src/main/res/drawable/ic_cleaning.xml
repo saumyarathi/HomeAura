@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Bucket body -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M16,28 L20,56 L44,56 L48,28 Z" />
+
+    <!-- Bucket top rim -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M14,24 L50,24 L48,28 L16,28 Z" />
+
+    <!-- Bucket handle arc -->
+    <path
+        android:fillColor="#1565C0"
+        android:strokeColor="#1565C0"
+        android:strokeWidth="3"
+        android:pathData="M20,24 C20,14 44,14 44,24" />
+
+    <!-- Water bubbles -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M26,36 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M36,44 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M30,50 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 Z" />
+
+    <!-- Mop/brush stripes on bucket -->
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M18,34 L46,34 L46,36 L18,36 Z" />
+
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Premium pill button (login): same rich purple gradient as Edit Profile. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#335B35B5">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="@color/purple_gradient_start"
+                android:centerColor="@color/purple_gradient_center"
+                android:endColor="@color/purple_gradient_end"
+                android:angle="0" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+</ripple>

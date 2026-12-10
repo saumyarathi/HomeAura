@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HomeAura brand mark: gradient house + leaf + growth swoosh -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Green growth swoosh under the house -->
+    <path
+        android:pathData="M12,86 C26,104 60,110 86,97"
+        android:strokeColor="#3FA46B"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+
+    <!-- House body with roof (vertical purple gradient) -->
+    <path
+        android:pathData="M26,54 L60,22 L94,54 L94,100 L26,100 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="26"
+                android:startY="22"
+                android:endX="94"
+                android:endY="100">
+                <item android:offset="0.0" android:color="#8B5CF6" />
+                <item android:offset="1.0" android:color="#4A2FA8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Door -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,100 L51,72 L69,72 L69,100 Z" />
+
+    <!-- Window panes on the door -->
+    <path
+        android:fillColor="#5B3FD6"
+        android:pathData="M55,76.5 L65,76.5 L65,83.5 L55,83.5 Z" />
+    <path
+        android:fillColor="#5B3FD6"
+        android:pathData="M55,87.5 L65,87.5 L65,94.5 L55,94.5 Z" />
+
+    <!-- Leaf overlapping the right side (green gradient) -->
+    <path
+        android:pathData="M60,62 C70,42 94,36 106,38 C104,58 93,73 74,71 C65,70 61,67 60,62 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="60"
+                android:startY="38"
+                android:endX="106"
+                android:endY="71">
+                <item android:offset="0.0" android:color="#7ED957" />
+                <item android:offset="1.0" android:color="#2E9E5B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Leaf vein -->
+    <path
+        android:pathData="M66,66 L100,44"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round" />
+</vector>

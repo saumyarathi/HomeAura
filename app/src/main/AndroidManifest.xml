@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_homeaura_logo"
+        android:label="HomeAura"
+        android:roundIcon="@drawable/ic_homeaura_logo"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.HomeAura">
+
+        <!-- Login Screen (Launcher) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Sign Up Screen -->
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- User Home Panel -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+
+        <!-- Service Detail Screen -->
+        <activity
+            android:name=".ServiceDetailActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- My Requests Screen -->
+        <activity
+            android:name=".MyRequestsActivity"
+            android:exported="false" />
+
+        <!-- Wishlist Screen -->
+        <activity
+            android:name=".WishlistActivity"
+            android:exported="false" />
+
+        <!-- Profile Screen -->
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <!-- Admin Dashboard -->
+        <activity
+            android:name=".AdminActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Admin Users Management -->
+        <activity
+            android:name=".AdminUsersActivity"
+            android:exported="false" />
+
+        <!-- Admin Service Requests Management -->
+        <activity
+            android:name=".AdminRequestsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CleaningCategoryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.HomeAura.BottomSheet" />
+        <activity android:name=".CleaningServicesListActivity" android:exported="false" />
+        <activity android:name=".BathroomCleaningDetailActivity" android:exported="false" />
+        <activity android:name=".DiningTableDetailActivity" android:exported="false" />
+        <activity android:name=".CartActivity" android:exported="false" />
+        <activity android:name=".PaymentActivity" android:exported="false" />
+        <activity android:name=".BathroomKitchenCatalogueActivity" android:exported="false" />
+        <activity android:name=".ServiceOptionActivity" android:exported="false" />
+        <activity android:name=".BookingConfirmationActivity" android:exported="false" />
+        <activity android:name=".GardeningCategoryActivity" android:exported="false" />
+        <activity android:name=".GardeningDetailActivity" android:exported="false" />
+        <activity android:name=".ComboDetailActivity" android:exported="false" />
+        <activity android:name=".BathroomKitchenComboActivity" android:exported="false" />
+        <activity android:name=".CompleteHomeCareComboActivity" android:exported="false" />
+        <activity android:name=".PestControlCategoryActivity" android:exported="false" />
+        <activity android:name=".PestControlDetailActivity" android:exported="false" />
+        <activity android:name=".ProcessingPaymentActivity" android:exported="false" />
+        <activity android:name=".MyOrdersActivity" android:exported="false" />
+        <activity android:name=".SofaCleaningDetailActivity" android:exported="false" />
+        <activity android:name=".CarpetCleaningDetailActivity" android:exported="false" />
+        <activity android:name=".EditProfileActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+
+
+            <activity
+            android:name=".SelectLocationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".AdminBookingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AdminBookingDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AdminUserDetailsActivity"
+            android:exported="false" />
+
+        <!-- Admin Service Catalogue Management -->
+        <activity
+            android:name=".AdminServicesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AdminServiceFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Admin Service Catalogue List (Edit / Delete) -->
+        <activity
+            android:name=".AdminServiceListActivity"
+            android:exported="false" />
+
+        <!-- Detail screen for admin-created services -->
+        <activity
+            android:name=".DynamicServiceDetailActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Firebase Cloud Messaging Service -->
+        <service
+            android:name=".HomeAuraFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>

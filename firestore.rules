@@ -1,0 +1,109 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() &&
+        (request.auth.token.role == 'admin' ||
+         get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role.lower() == 'admin');
+    }
+
+    // Users Collection
+    match /users/{userId} {
+      allow read: if isOwner(userId) || isAdmin();
+      allow create: if isAuthenticated()
+        && request.auth.uid == userId
+        && request.resource.data.role == 'user';
+      allow update: if isAdmin()
+        || (isOwner(userId)
+            && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role']));
+      allow delete: if isAdmin();
+
+      // User Wishlist Subcollection
+      match /wishlist/{wishlistId} {
+        allow read, write: if isOwner(userId) || isAdmin();
+      }
+    }
+
+    // Top-Level Orders Collection
+    match /orders/{orderId} {
+      allow read: if isAdmin() || (isAuthenticated() && resource.data.userId == request.auth.uid);
+      allow create: if isAuthenticated();
+      // Admin can update any field.
+      // Customers can only update rating, feedback, and ratedAt on their own orders.
+      allow update: if isAdmin() ||
+        (isAuthenticated() &&
+         resource.data.userId == request.auth.uid &&
+         request.resource.data.diff(resource.data).affectedKeys()
+           .hasOnly(['rating', 'feedback', 'ratedAt']));
+      allow delete: if isAdmin();
+    }
+
+    // User Subcollection Orders (Legacy / Synced)
+    match /orders/{userId}/items/{orderId} {
+      allow read: if isOwner(userId) || isAdmin();
+      allow create: if isOwner(userId) || isAdmin();
+      allow update: if isAdmin() ||
+        (isOwner(userId) &&
+         request.resource.data.diff(resource.data).affectedKeys()
+           .hasOnly(['rating', 'feedback', 'ratedAt']));
+      allow delete: if isAdmin();
+    }
+
+    // Complaints Collection
+    match /complaints/{complaintId} {
+      allow read: if isAdmin() || (isAuthenticated() && resource.data.userId == request.auth.uid);
+      allow create: if isAuthenticated();
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // Service Catalogue (admin-managed; created via Admin Panel → Manage Services)
+    match /services/{serviceId} {
+      // Catalogue is readable by any signed-in app user (the user panel
+      // category screens load these documents)
+      allow read: if isAuthenticated();
+      // Only authenticated admins may create, edit or delete services.
+      // The role is verified server-side from the user document, not trusted
+      // from the client.
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Phone-number reservations (uniqueness lock; doc ID = normalized 10-digit phone)
+    match /phone_reservations/{phone} {
+      // Any signed-in user may check whether a phone is already reserved
+      allow get: if isAuthenticated();
+      // A user may claim a reservation that stores their own uid; admins may
+      // additionally seed reservations for legacy accounts during migration.
+      allow create: if isAuthenticated()
+        && (request.resource.data.uid == request.auth.uid || isAdmin());
+      // Immutable once claimed — only release (delete) is allowed, and only
+      // by the owning user (signup rollback / phone change) or an admin
+      // (releasing orphans left by failed signups).
+      allow update: if false;
+      allow delete: if isAuthenticated()
+        && (resource.data.uid == request.auth.uid || isAdmin());
+      // Admin maintenance tool lists all reservations to find orphans.
+      allow list: if isAdmin();
+    }
+
+    // Admin FCM Tokens
+    match /admin_tokens/{tokenId} {
+      allow read, write: if isAdmin();
+    }
+
+    // Service Requests (Legacy support)
+    match /service_requests/{requestId} {
+      allow read, write: if isAuthenticated();
+    }
+  }
+}

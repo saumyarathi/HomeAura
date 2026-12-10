@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Unselected green-outline filter chip (COMPLETED) on white fill. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#262E9B57">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+            <stroke
+                android:width="1.5dp"
+                android:color="#2E9B57" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</ripple>

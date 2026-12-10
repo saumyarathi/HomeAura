@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Faint decorative leaf sprig for the top corner -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="130dp"
+    android:height="130dp"
+    android:viewportWidth="130"
+    android:viewportHeight="130">
+    <path
+        android:fillColor="#C9BDF0"
+        android:pathData="M18,10 C40,14 54,30 56,52 C38,54 22,42 18,10 Z" />
+    <path
+        android:fillColor="#D8CFF5"
+        android:pathData="M60,70 C78,66 94,72 102,86 C88,96 68,90 60,70 Z" />
+    <path
+        android:fillColor="#BFE7D2"
+        android:pathData="M46,96 C58,92 72,96 78,106 C68,114 52,110 46,96 Z" />
+</vector>

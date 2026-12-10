@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F0FF"
+    tools:context=".SignupActivity">
+
+    <ScrollView
+        android:id="@+id/signupScrollView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:overScrollMode="always"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:paddingTop="35dp"
+            android:paddingBottom="50dp">
+
+            <!-- Logo -->
+            <ImageView
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_homeaura_logo"
+                android:contentDescription="HomeAura Logo"
+                android:layout_marginBottom="8dp" />
+
+            <!-- App Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="HomeAura"
+                android:textColor="#29213F"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="3dp" />
+
+            <!-- Subtitle -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Create your account"
+                android:textColor="#756C91"
+                android:textSize="14sp"
+                android:layout_marginBottom="22dp" />
+
+            <!-- Signup Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="6dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="22dp">
+
+                    <!-- Full Name -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Full Name"
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <EditText
+                        android:id="@+id/nameEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Enter your full name"
+                        android:inputType="textPersonName"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- Email -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Email"
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <EditText
+                        android:id="@+id/emailEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Enter your email"
+                        android:inputType="textEmailAddress"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- Phone -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Phone Number"
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <EditText
+                        android:id="@+id/phoneEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Enter your phone number"
+                        android:inputType="phone"
+                        android:maxLength="10"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- Password -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Password"
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <EditText
+                        android:id="@+id/passwordEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Create a password"
+                        android:inputType="textPassword"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="8dp" />
+
+                    <!-- Password Requirements Box -->
+                    <LinearLayout
+                        android:id="@+id/layoutPasswordRequirements"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:background="#F8F6FF"
+                        android:padding="12dp"
+                        android:layout_marginBottom="15dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Password Requirements:"
+                            android:textColor="#3B3157"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="6dp" />
+
+                        <TextView
+                            android:id="@+id/tvReqUppercase"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="✕ At least 1 uppercase letter (A-Z)"
+                            android:textColor="#756C91"
+                            android:textSize="12sp"
+                            android:layout_marginBottom="3dp" />
+
+                        <TextView
+                            android:id="@+id/tvReqLowercase"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="✕ At least 1 lowercase letter (a-z)"
+                            android:textColor="#756C91"
+                            android:textSize="12sp"
+                            android:layout_marginBottom="3dp" />
+
+                        <TextView
+                            android:id="@+id/tvReqSpecial"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="✕ At least 1 special character (!@#$%...)"
+                            android:textColor="#756C91"
+                            android:textSize="12sp"
+                            android:layout_marginBottom="3dp" />
+
+                        <TextView
+                            android:id="@+id/tvReqLength"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="✕ Minimum 6 characters"
+                            android:textColor="#756C91"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <!-- Confirm Password -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Confirm Password"
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <EditText
+                        android:id="@+id/confirmPasswordEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Re-enter your password"
+                        android:inputType="textPassword"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="22dp" />
+
+                    <!-- Address Details -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Address Details"
+                        android:textColor="#29213F"
+                        android:textSize="19sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Map Selection Button -->
+                    <LinearLayout
+                        android:id="@+id/btnSelectLocation"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/edit_text_background"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:layout_marginBottom="12dp">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/ic_my_location"
+                            app:tint="#7057D9"
+                            android:contentDescription="Map icon"
+                            android:layout_marginEnd="8dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Select Permanent Location on Map"
+                            android:textColor="#7057D9"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <!-- Permanent Location Confirmed Card -->
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cardPermanentLocation"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        app:cardBackgroundColor="#E8F5E9"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="0dp"
+                        android:layout_marginBottom="15dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="12dp"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="✓"
+                                android:textColor="#2E7D32"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                android:layout_marginEnd="10dp" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Permanent Location Set"
+                                    android:textColor="#2E7D32"
+                                    android:textSize="13sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tvPermanentLocationAddress"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text=""
+                                    android:textColor="#1B5E20"
+                                    android:textSize="12sp"
+                                    android:layout_marginTop="2dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- House / Flat -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="House / Flat No."
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <EditText
+                        android:id="@+id/houseEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="House / Flat number"
+                        android:inputType="text"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- Street / Area -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Street / Area"
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <EditText
+                        android:id="@+id/streetEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Street or area"
+                        android:inputType="text"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- City -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="City"
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <EditText
+                        android:id="@+id/cityEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Enter city"
+                        android:inputType="textCapWords"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- State -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="State"
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/stateEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Select state / UT"
+                        android:inputType="textCapWords"
+                        android:completionThreshold="1"
+                        android:dropDownHeight="240dp"
+                        android:drawableEnd="@drawable/ic_dropdown_arrow"
+                        android:drawablePadding="8dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="15dp" />
+
+                    <!-- PIN -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="PIN Code"
+                        android:textColor="#3B3157"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="7dp" />
+
+                    <EditText
+                        android:id="@+id/pinEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Enter PIN code"
+                        android:inputType="number"
+                        android:maxLength="6"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#29213F"
+                        android:textColorHint="#9B94AA"
+                        android:textSize="15sp"
+                        android:layout_marginBottom="22dp" />
+
+                    <!-- Create Account -->
+                    <Button
+                        android:id="@+id/createAccountButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="55dp"
+                        android:background="@drawable/login_button_background"
+                        android:text="CREATE ACCOUNT"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:elevation="2dp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Login Link -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Already have an account? "
+                    android:textColor="#756C91"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/loginText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Login"
+                    android:textColor="#7057D9"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:padding="5dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Pot body -->
+    <path
+        android:fillColor="#B97A4A"
+        android:pathData="M20,44 L22,56 L42,56 L44,44 Z" />
+
+    <!-- Pot rim -->
+    <path
+        android:fillColor="#A0632F"
+        android:pathData="M18,42 L46,42 L44,44 L20,44 Z" />
+
+    <!-- Soil -->
+    <path
+        android:fillColor="#6B4226"
+        android:pathData="M22,44 L42,44 L41,48 L23,48 Z" />
+
+    <!-- Stem -->
+    <path
+        android:fillColor="#55B88A"
+        android:pathData="M31,20 L33,20 L33,44 L31,44 Z" />
+
+    <!-- Left leaf -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M32,30 C20,22 14,12 18,8 C22,4 30,14 32,30 Z" />
+
+    <!-- Right leaf -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M32,28 C44,20 50,10 46,6 C42,2 34,12 32,28 Z" />
+
+    <!-- Small top leaf -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M32,18 C28,10 32,4 32,4 C32,4 36,10 32,18 Z" />
+
+</vector>

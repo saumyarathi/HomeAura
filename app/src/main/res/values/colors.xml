@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- HomeAura brand button palette -->
+    <!-- Primary gradient (lighter purple left → darker purple right) -->
+    <color name="purple_gradient_start">#7046D8</color>
+    <color name="purple_gradient_center">#6038C0</color>
+    <color name="purple_gradient_end">#5630AE</color>
+    <!-- Enabled primary flat accents (icons, counts, progress bars) -->
+    <color name="purple_primary">#7046D3</color>
+    <!-- Pressed / gradient end -->
+    <color name="purple_primary_pressed">#5B35B5</color>
+    <!-- Disabled fill (visibly lighter, but still recognizably purple) -->
+    <color name="purple_primary_disabled">#D8D1E5</color>
+    <!-- Primary button label -->
+    <color name="purple_on_primary">#FFFFFF</color>
+    <!-- Muted label used on the disabled fill -->
+    <color name="purple_on_primary_disabled">#827A90</color>
+    <!-- Secondary action fill and label (light lavender + dark purple text) -->
+    <color name="purple_secondary_bg">#E7DEFF</color>
+    <color name="purple_secondary_text">#5633A8</color>
+</resources>

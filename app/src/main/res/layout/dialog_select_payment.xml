@@ -1,0 +1,94 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    app:cardCornerRadius="16dp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardElevation="8dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pay via"
+        android:textColor="#29213F"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Radio options -->
+    <RadioGroup
+        android:id="@+id/radioGroupPayment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/radioUPI"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="UPI Apps"
+            android:textColor="#29213F"
+            android:textSize="15sp"
+            android:buttonTint="#7057D9"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F0EDFF" />
+
+        <RadioButton
+            android:id="@+id/radioCard"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Credit &amp; Debit Cards"
+            android:textColor="#29213F"
+            android:textSize="15sp"
+            android:buttonTint="#7057D9"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F0EDFF" />
+
+        <RadioButton
+            android:id="@+id/radioNetBanking"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Net Banking"
+            android:textColor="#29213F"
+            android:textSize="15sp"
+            android:buttonTint="#7057D9"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp" />
+
+    </RadioGroup>
+
+    <!-- Pay Now button -->
+    <Button
+        android:id="@+id/btnPayNow"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Pay Now"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
